@@ -13,3 +13,9 @@ venv/
 .vscode/
 .idea/
 *.swp
+
+# 여행기(사후 기록) 생성물 — 실제 방문 좌표와 사진이 들어 있다. 절대 커밋하지 않는다.
+# 만드는 법은 스킬 travel-journal 참고. 계획서는 파일이 없으면 조용히 가져오기 안내를 띄운다.
+*/journal_data.js
+*/journal_data.json
+*/journal_photos/
